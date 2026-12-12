@@ -12,7 +12,8 @@ description: >-
   machine-written, when the user says "make this sound like me", "less
   generic", "this reads like AI", "restore my voice", "use my own words", or
   asks why a detector flags their page. It is not a detector and not a way to
-  disguise text nobody wrote: it needs real material from the author.
+  disguise text nobody wrote: the own-style goal needs real material from
+  the author.
 ---
 
 # Author Signature
