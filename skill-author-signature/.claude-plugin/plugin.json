@@ -1,0 +1,28 @@
+{
+	"name": "author-signature",
+	"version": "1.8.1",
+	"description": "Make a text less generic by restoring what is particular to its author: their own wording, uneven pacing and a small recurring vocabulary, measured with the InfraNodus text signature.",
+	"author": {
+		"name": "InfraNodus",
+		"url": "https://infranodus.com"
+	},
+	"license": "Apache-2.0 AND CC-BY-4.0",
+	"keywords": [
+		"infranodus",
+		"writing",
+		"editing",
+		"voice",
+		"text-signature",
+		"style",
+		"generic-text"
+	],
+	"homepage": "https://github.com/infranodus/skills-lab",
+	"repository": "https://github.com/infranodus/skills-lab",
+	"documentationUrl": "https://github.com/infranodus/skills-lab",
+	"supportUrl": "https://support.noduslabs.com",
+	"privacyPolicyUrl": "https://infranodus.com/about/privacy-policy",
+	"termsOfServiceUrl": "https://infranodus.com/about/terms-conditions",
+	"skills": [
+		"./"
+	]
+}

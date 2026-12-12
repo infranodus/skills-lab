@@ -1,12 +1,14 @@
 # InfraNodus Skills Lab
 
-Experimental thinking, perspective, planning and video skills from [InfraNodus](https://infranodus.com). They moved here from [infranodus/skills](https://github.com/infranodus/skills), which now focuses on the core InfraNodus skill (knowledge graph + gap finder for your notes, vault or agent memory) and the research-to-publish workflow around it.
+Experimental thinking, perspective, planning, writing and video skills from [InfraNodus](https://infranodus.com). They moved here from [infranodus/skills](https://github.com/infranodus/skills), which now focuses on the core InfraNodus skill (knowledge graph + gap finder for your notes, vault or agent memory) and the research-to-publish workflow around it.
 
 Several of these skills use the [InfraNodus MCP server](https://infranodus.com/mcp) for graph analysis; they still work without it, with fewer features. No plugin here brings the server: connect the InfraNodus connector (claude.ai Settings → Connectors) or run `claude mcp add --transport http infranodus https://mcp.infranodus.com`, then sign in. That way a plugin never hides or duplicates the connector you already have.
 
 ## Skills
 
 - **Actionize** (`actionize`, folder `skill-actionize`) - Turn insights, findings, or research into an actionable plan with deadlines and scheduled reminders. Collaboratively designs the plan with the user, saves it to the project, and sets up cron-based Telegram reminders for upcoming and overdue tasks. Includes a planning diagnostics mode that analyzes patterns like chronic deferral, vague tasks, and missing dependencies. Uses [InfraNodus MCP server](https://infranodus.com/mcp) to compare the original research against the plan and surface gaps. Use it after completing research or brainstorming when you have insights but no concrete next steps.
+
+- **Author Signature** (`author-signature`, folder `skill-author-signature`) - Make a text less generic by restoring what is particular to its author: their own published or spoken wording, uneven pacing, and a small recurring vocabulary. Measures the text with the [InfraNodus MCP server](https://infranodus.com/mcp) `analyze_text_signature` tool before and after each change and can check an AI-text detector at the end. Says plainly what the signature tool can and cannot show (it is not a detector), needs real material from the author, and comes with the findings of the session it was built from.
 
 - **Critical Perspective** (`critical-perspective`, folder `skill-critical-perspective`) - Engage in critical thinking by questioning assumptions, exploring alternative perspectives, and uncovering latent topics in conversations.
 

@@ -25,6 +25,7 @@
 	"termsOfServiceUrl": "https://infranodus.com/about/terms-conditions",
 	"skills": [
 		"./skill-actionize",
+		"./skill-author-signature",
 		"./skill-critical-perspective",
 		"./skill-embodied-navigation",
 		"./skill-perspective-reversal",
