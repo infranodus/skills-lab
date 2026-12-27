@@ -348,18 +348,24 @@ Lists feel complete, not intriguing.
 ### Rule 12: One Focal Point
 One idea. No exceptions.
 
-**Bad**: Multiple text blocks + multiple images + arrows + emojis
-**Good**: Single word + one clear image/expression
+**Bad**: Multiple text blocks + multiple images + several arrows + emojis
+**Good**: One short phrase + one clear image, with at most one arrow or highlight pointing at the gap or improvement
 
-### Rule 13: Fewer Words = Higher CTR
-Especially critical on mobile.
+### Rule 13: Few Words That Name What Is Missing or Better
+Short text matters most on mobile, but meaning comes before word count.
 
-| Word Count | CTR Impact |
-|------------|------------|
-| 1 word | Highest |
-| 2-3 words | High |
-| 4-5 words | Acceptable |
-| 6+ words | Kills CTR |
+| Word Count | Use |
+|------------|-----|
+| 1 word | Only if it carries the gap or result alone |
+| 2-4 words | Default |
+| 5 words | Acceptable |
+| 6+ words | Too long |
+
+| ❌ Process | ✓ Missing | ✓ Better |
+|-----------|-----------|----------|
+| Optimize Your Notes | What Your Notes Miss | Notes That Think |
+| Improve Your Budget | The Missing Expense | A Calmer Budget |
+| Use AI Properly | Your AI Needs This | Better Than Chat |
 
 **Examples of powerful single words**:
 - WRONG

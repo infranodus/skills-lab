@@ -1,6 +1,8 @@
 # Video Script Structure
 
-When creating actual video scripts, follow this proven sequence. Every script must hit each stage in order:
+Use this sequence for Shorts and for the first 60-90 seconds of any video. For the body of a tutorial, demo, comparison, or build over about 5 minutes, use [long-form-structure.md](long-form-structure.md).
+
+A Short or an intro should hit each stage in order:
 
 **Pattern Interrupt → Hook → (Framing) Why It Matters → Curiosity Loop → Escalation → Payoff → Relevance Bridge → Optional New Loop**
 
