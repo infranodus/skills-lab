@@ -1,6 +1,6 @@
 ---
 name: youtube-viral-optimizer
-description: Generate high-CTR YouTube thumbnails, titles, and video scripts optimized for virality. Use when the user asks to create YouTube video titles, thumbnail text/concepts, video scripts, optimize existing titles for CTR, analyze why a video isn't performing, or needs help making content more clickable. Covers thumbnail wording, title copywriting, video script structuring (Pattern Interrupt → Hook → Framing → Curiosity Loop → Escalation → Payoff → Relevance Bridge → Loop Reopen), and YouTube algorithm optimization.
+description: Generate high-CTR YouTube thumbnails, titles, and video scripts optimized for virality. Use when the user asks to create YouTube video titles, thumbnail text/concepts, video scripts, optimize existing titles for CTR, analyze why a video isn't performing, or needs help making content more clickable. Covers thumbnail wording, title copywriting, video script structuring for Shorts, intros, and long-form tutorials, and YouTube algorithm optimization.
 ---
 
 # YouTube Viral Optimizer
@@ -15,6 +15,24 @@ Before generating titles or scripts, establish the channel's context. Ask for or
 - **Audience**: Who watches? (e.g., beginners, professionals, prosumers, hobbyists)
 - **YouTube's perception of the channel**: What topics does the algorithm associate with this channel?
 - **Unique angle / differentiator**: What perspective or expertise sets this channel apart from competitors?
+
+If a `references/channel-*.md` file exists for this channel, read it first. Its measured results override the general rules below.
+
+### The Missing-or-Better Principle
+
+Every video must communicate one of two things: **something is missing**, or **something gets better**. Decide which before writing a title, thumbnail, or script, and carry the same promise through all three.
+
+| Angle | The viewer thinks | Thumbnail text |
+|---|---|---|
+| **Missing** | "What am I not seeing?" | "The Missing Step", "Blind Spots", "[Known Thing] Needs This" |
+| **Better** | "I want that version" | "Better [Known Thing]", "A Brain for [Known Thing]" |
+
+Do not lead with the process. "Optimize", "improve", "manage", and "how to use" describe work, not a gap or a result:
+
+- "Optimize Your Notes" → "What Your Notes Miss" (missing) or "Notes That Think" (better)
+- "Improve Your Workouts" → "The Missing Rep" (missing) or "Stronger in Half the Time" (better, only if true)
+
+Anchor the promise to something the viewer already knows: a tool, a person, a format, or a common problem. The video must then deliver exactly that gap or result.
 
 ### The Differentiator Principle
 
@@ -41,7 +59,7 @@ Every channel needs a unique lens — the thing that makes its take on any topic
    - Analyze search intent for video topic keywords
    - Map search results to find content gaps
    - Identify low-competition, high-volume opportunities
-2. Analyze the video topic/transcript for key tensions and outcomes
+2. Analyze the video topic/transcript for key tensions and outcomes, then write the promise in one sentence: what is missing, or what gets better
 3. Check topic alignment with channel's algorithm positioning
 4. Generate multiple title + thumbnail combinations targeting identified gaps
 5. Self-rate each option against CTR rules AND algorithm factors
@@ -200,7 +218,8 @@ YouTube pushes videos that hit ALL of these:
 
 ### Core Principles
 - One idea. One focal point. No exceptions
-- Fewer words = higher CTR (1 word ideal, max 4-5)
+- 2-4 words that name what is missing or better. Use 1 word only if it does that alone ("WASTED"); never more than 5
+- No process verbs: "Optimize X" says nothing about the gap or the result
 - Must be instantly understandable without title (1 second test)
 - Signal who this is for (no emojis for professional content)
 
@@ -208,6 +227,18 @@ YouTube pushes videos that hit ALL of these:
 - **Critical**: Title and thumbnail must NOT say the same thing
 - They should NOT answer each other — they create a gap together
 - Example: Title "Why Your Workouts Don't Work" → Thumbnail "WASTED" (with gym image)
+
+### Layout for Tutorials and Tools
+- One familiar logo or object, so the viewer recognizes the topic at once
+- One simple visual of the result with a few large labels, not a full interface screenshot
+- One arrow or highlight pointing at the exact gap or improvement
+- A large face with a calm expression, if the channel uses faces
+- Strong contrast between text and background
+
+A consistent layout helps recognition but does not earn the click. If two thumbnails share a layout and one does better, look at the words and the topic first.
+
+### Test It
+Prepare two versions with different promises (one "missing", one "better"), not two colors of the same one. If a published video holds viewers but has a low CTR, change its thumbnail before remaking the video.
 
 ### Visual Elements
 - Binary contrast beats explanation
@@ -251,11 +282,16 @@ Show complexity → simple solution: "Hundreds of ideas → one framework"
 
 ## Video Script Structure
 
-When creating actual video scripts, follow the proven stage sequence. Every script must hit each stage in order:
+Choose the structure by format:
+
+- **Tutorials, demos, comparisons, and builds over about 5 minutes**: use [Long-Form Tutorial Structure](references/long-form-structure.md). In short: known thing + gap → payoff preview before 1:30 → why it works → build on a real project by 3:00-4:00 → the gap closes → variations → close.
+- **Shorts, and the first 60-90 seconds of any video**: use the stage sequence below.
+
+For Shorts and intros, follow the proven stage sequence. Every script must hit each stage in order:
 
 **Pattern Interrupt → Hook → Framing → Curiosity Loop → Escalation → Payoff → Relevance Bridge → Loop Reopen**
 
-Before the stages, address Big TAM (open with a universal framing, no niche jargon) and validate credibility. Use the full reference for stage-by-stage guidance, a fill-in script template, and the pre-publish checklist.
+Before the stages, address Big TAM (open with a universal framing, no niche jargon; a famous tool or person is not jargon, your own feature names are) and validate credibility. Use the full reference for stage-by-stage guidance, a fill-in script template, and the pre-publish checklist.
 
 See [Video Script Structure](references/script-structure.md)
 
@@ -275,7 +311,8 @@ For each video concept, provide:
 ## Option [N]
 
 **Title**: [title text]
-**Thumbnail Text**: [1-5 words]
+**Promise**: [missing / better] — [one sentence]
+**Thumbnail Text**: [2-4 words naming the gap or result]
 **Thumbnail Concept**: [brief visual description]
 
 **SEO Analysis** (from InfraNodus research):
@@ -317,11 +354,15 @@ Generate 3-5 options, then recommend top 1-2 with reasoning that addresses click
 | Same words in title + thumbnail | Complementary gap |
 | Busy thumbnails | Single focal point |
 | Neutral statements | Opinionated takes |
-| Long thumbnail text | 1-3 words max |
+| Long thumbnail text | 2-4 words that name the gap or result |
+| Process verbs on the thumbnail ("Optimize X") | What is missing or better ("What X Misses") |
+| Thumbnail with no text and no clear gap | A short promise plus one arrow or highlight |
 
 ## Detailed Reference
 
 For comprehensive rules with extensive examples, see [ctr-rules-detailed.md](references/ctr-rules-detailed.md).
+
+For tutorials, comparisons, and other long videos, see [long-form-structure.md](references/long-form-structure.md).
 
 For the full script stage breakdown, template, and checklist, see [script-structure.md](references/script-structure.md).
 
